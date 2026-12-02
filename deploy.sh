@@ -1,5 +1,5 @@
 #!/bin/bash
-# Deploy ke GitHub Pages: commit semua perubahan lalu push ke repo nyranazwa/siumper.
+# Deploy ke GitHub Pages: commit semua perubahan lalu push ke repo nyranazwa/siumper-qr.
 # Pemakaian:  ./deploy.sh "pesan singkat perubahan"     (pesan boleh dikosongkan)
 #
 # Pengaturan awal (cukup sekali):
@@ -13,4 +13,4 @@ MSG="${1:-Update $(date '+%Y-%m-%d %H:%M')}"
 git add -A
 if ! git diff --cached --quiet; then git commit -q -m "$MSG"; fi
 git push origin main
-echo "Selesai. Situs diperbarui dalam 1-2 menit: https://nyranazwa.github.io/siumper/"
+echo "Selesai. Situs diperbarui dalam 1-2 menit: https://nyranazwa.github.io/siumper-qr/"

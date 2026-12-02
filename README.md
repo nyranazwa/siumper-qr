@@ -41,7 +41,7 @@ Cek dan reservasi (chatbot lewat form, teks, maupun NLP, serta form di dashboard
 
 ## Deploy otomatis ke GitHub Pages
 Setelah mengubah file, jalankan `./deploy.sh "pesan singkat"` di folder ini. Skrip akan commit dan push ke
-https://github.com/nyranazwa/siumper, lalu GitHub Pages memperbarui situs dalam 1-2 menit. Pengaturan awal (sekali saja): lihat bagian bawah file `deploy.sh`.
+https://github.com/nyranazwa/siumper-qr, lalu GitHub Pages memperbarui situs dalam 1-2 menit. Pengaturan awal (sekali saja): lihat bagian bawah file `deploy.sh`.
 
 ## Lacak barang lewat QR stiker DBR
 - **Dashboard:** tiap kode stiker DBR (`DBR-2026-xxxx`) otomatis punya QR yang isinya kode itu. Buka *Daftar Barang Ruangan (DBR) > Rincian Barang*: kolom **QR** menampilkan kodenya; klik untuk **Unduh PNG** atau **Cetak**. Tombol **🏷 Cetak Stiker QR** (di Rincian Gedung dan Rincian Barang) mencetak lembar stiker satu gedung/ruangan sekaligus (QR + kode + nama barang + lokasi). Barang baru langsung punya QR, tidak ada data tambahan yang disimpan.
